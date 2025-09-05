@@ -1,0 +1,39 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.carton {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 5px;
+  margin: 20px auto;
+  width: max-content;
+}
+
+.celda {
+  background-color: #ffeb3b; /* amarillo moderno */
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  transition: transform 0.2s;
+}
+
+.celda:hover {
+  transform: scale(1.05);
+}
+
+.estrella {
+  color: rgb(255, 174, 0);
+  font-size: 24px;
+  text-shadow: 0 0 5px orange;
+}
+.carton .celda:nth-child(-n+5) {
+  background-color: #ff9800;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
